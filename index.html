@@ -1,236 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pastel Palette - Premium Products</title>
-    <meta name="description" content="Discover high-quality packaging materials and delicious food products at Pastel Palette. Fully customizable solutions for your needs.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veera Agencies — Premium Packaging & Frozen Food</title>
+  <meta name="description" content="Premium packaging supplies and frozen food solutions. Burgers boxes, wooden spoons, frozen nuggets, syrups and more. Request a quote today.">
+  
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div id="loading-screen">
-        <div class="loader">
-            <div class="loader-circle"></div>
-            <h2>Pastel Palette</h2>
+  <!-- Animated Background -->
+  <div class="bg-animation"></div>
+  
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="floating-element" style="width: 100px; height: 100px; top: 10%; left: 5%; animation-delay: 0s;"></div>
+    <div class="floating-element" style="width: 150px; height: 150px; top: 60%; left: 80%; animation-delay: 2s;"></div>
+    <div class="floating-element" style="width: 80px; height: 80px; top: 80%; left: 10%; animation-delay: 4s;"></div>
+    <div class="floating-element" style="width: 120px; height: 120px; top: 30%; left: 70%; animation-delay: 6s;"></div>
+  </div>
+  
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light glass-nav fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-circle me-2">UP</div>
+        <div class="brand-text">
+          <div class="brand-title">Veera Agencies</div>
+          <small class="brand-sub">Packaging & Frozen Foods</small>
         </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-cta" href="#contact">Request Quote</a>
+          </li>
+        </ul>
+      </div>
     </div>
+  </nav>
 
-    <!-- Theme Toggle -->
-    <div class="theme-toggle">
-        <button id="theme-btn">
-            <i class="fas fa-palette"></i>
-        </button>
-        <div class="theme-options">
-            <div class="theme-option" data-theme="packaging">Packaging</div>
-            <div class="theme-option" data-theme="food">Food</div>
+  <!-- HERO -->
+  <header id="home" class="hero-section">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="hero-title fade-in-up" data-aos="fade-up">Premium Packaging & Fresh Frozen Foods</h1>
+          <p class="lead text-muted fade-in-up" data-aos="fade-up" data-aos-delay="100">From wooden spoons to burger boxes — high-quality, sustainable packaging and dependable frozen food supplies for restaurants, caterers and retailers.</p>
+
+          <div class="mt-4 fade-in-up" data-aos="fade-up" data-aos-delay="200">
+            <a class="btn btn-primary btn-lg me-3 pulse" href="#products">Explore Products</a>
+            <a class="btn btn-outline-secondary btn-lg" href="tel:+91XXXXXXXXXX">Call Us</a>
+          </div>
+
+          <div class="quick-features mt-5 fade-in-up" data-aos="fade-up" data-aos-delay="300">
+            <div class="d-flex gap-3">
+              <div class="feature">
+                <strong>Fast Delivery</strong>
+                <p class="small text-muted mb-0">Local & national shipping</p>
+              </div>
+              <div class="feature">
+                <strong>Custom Orders</strong>
+                <p class="small text-muted mb-0">Bulk & private label</p>
+              </div>
+              <div class="feature">
+                <strong>Food-safe</strong>
+                <p class="small text-muted mb-0">Certified materials</p>
+              </div>
+            </div>
+          </div>
         </div>
+
+        <div class="col-lg-6 text-center hero-visual">
+          <div class="floating-card" data-aos="fade-left" data-aos-delay="300">
+            <img src="https://images.unsplash.com/photo-1556909114-4d0d853e5e25?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Packaging illustration" class="img-fluid main-illus">
+          </div>
+        </div>
+      </div>
     </div>
+  </header>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h1>Pastel Palette</h1>
-            </div>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#products" class="nav-link">Products</a>
-                <a href="#contact" class="nav-link">Contact</a>
-                <a href="#" class="nav-link cart-icon">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="cart-count">0</span>
-                </a>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+  <!-- ABOUT -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <div class="card glass-card p-4" data-aos="fade-right">
+            <h2>About Veera Agencies</h2>
+            <p class="text-muted">Veera Agencies provides complete packaging solutions and frozen food products for restaurants, caterers and retailers. We focus on quality, hygiene and sustainable materials — ready to serve small orders and large-scale supply chains.</p>
+            <ul class="list-unstyled mb-0">
+              <li><i class="fas fa-check-circle text-warning me-2"></i>Large inventory of packaging items</li>
+              <li><i class="fas fa-check-circle text-warning me-2"></i>Frozen meat & vegetarian options</li>
+              <li><i class="fas fa-check-circle text-warning me-2"></i>Wholesale & custom packaging</li>
+            </ul>
+          </div>
         </div>
-    </nav>
-
-    <!-- Home Section -->
-    <section id="home" class="section home-section">
-        <div class="home-content">
-            <div class="home-text">
-                <h2 class="home-title">Premium <span class="highlight">Products</span> for Your Needs</h2>
-                <p class="home-description">Discover our collection of high-quality packaging materials and delicious food products. All fully customizable to match your brand.</p>
-                <div class="home-buttons">
-                    <a href="#products" class="btn btn-primary">Shop Now</a>
-                    <a href="#about" class="btn btn-secondary">Learn More</a>
-                </div>
-            </div>
-            <div class="home-image">
-                <div class="floating-card card-1">
-                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Packaging Materials">
-                    <h3>Eco Packaging</h3>
-                </div>
-                <div class="floating-card card-2">
-                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Food Products">
-                    <h3>Gourmet Foods</h3>
-                </div>
-                <div class="floating-card card-3">
-                    <img src="https://images.unsplash.com/photo-1589923188651-268a35c9160f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Custom Solutions">
-                    <h3>Custom Solutions</h3>
-                </div>
-            </div>
+        <div class="col-md-5 text-center" data-aos="fade-left" data-aos-delay="200">
+          <div class="about-illus p-4">
+            <svg width="220" height="220" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%">
+                  <stop offset="0%" stop-color="#e8f7ee"/>
+                  <stop offset="100%" stop-color="#f7efe8"/>
+                </linearGradient>
+              </defs>
+              <rect rx="24" width="200" height="200" fill="url(#g1)"/>
+              <g transform="translate(30,40)" fill="#9fbf9f">
+                <rect x="0" y="18" width="110" height="18" rx="6"/>
+                <rect x="10" y="0" width="90" height="18" rx="6"/>
+                <rect x="18" y="36" width="70" height="12" rx="6"/>
+              </g>
+            </svg>
+          </div>
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="container">
-            <h2 class="section-title">About Us</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>At Pastel Palette, we believe in providing high-quality products with a personal touch. Our journey began with a simple idea: to offer beautiful, functional, and sustainable solutions for businesses and individuals alike.</p>
-                    <p>Whether you're looking for eco-friendly packaging materials or delicious gourmet foods, we've got you covered. Our team is dedicated to ensuring every product meets our high standards of quality and aesthetics.</p>
-                    <div class="stats">
-                        <div class="stat">
-                            <h3>500+</h3>
-                            <p>Happy Clients</p>
-                        </div>
-                        <div class="stat">
-                            <h3>100+</h3>
-                            <p>Products</p>
-                        </div>
-                        <div class="stat">
-                            <h3>5 Years</h3>
-                            <p>Experience</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Our Team">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section id="products" class="section products-section">
-        <div class="container">
-            <h2 class="section-title">Our Products</h2>
-            <div class="category-tabs">
-                <button class="category-tab active" data-category="all">All Products</button>
-                <button class="category-tab" data-category="packaging">Packaging</button>
-                <button class="category-tab" data-category="food">Food</button>
-            </div>
-            <div class="products-grid" id="products-grid">
-                <!-- Products will be loaded dynamically -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h3>Visit Us</h3>
-                            <p>123 Pastel Street, Colorful City</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>Call Us</h3>
-                            <p>+1 234 567 8900</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email Us</h3>
-                            <p>hello@pastelpalette.com</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Pastel Palette</h3>
-                    <p>Your one-stop shop for premium packaging materials and gourmet food products.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-pinterest"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#products">Products</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="#">Packaging Materials</a></li>
-                        <li><a href="#">Food Products</a></li>
-                        <li><a href="#">Custom Orders</a></li>
-                        <li><a href="#">Seasonal Items</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Newsletter</h4>
-                    <p>Subscribe to get updates on new products and offers.</p>
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email">
-                        <button type="submit">Subscribe</button>
-                    </form>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2023 Pastel Palette. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Product Modal -->
-    <div id="product-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-modal">&times;</span>
-            <div class="modal-body" id="modal-body">
-                <!-- Product details will be loaded here -->
-            </div>
-        </div>
+      </div>
     </div>
+  </section>
 
-    <script src="script/script.js"></script>
+  <!-- PRODUCTS -->
+  <section id="products" class="py-5 bg-soft">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2>Product Categories</h2>
+        <p class="text-muted">Browse our catalog — click any category to see products and request a quote.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Category Card -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card product-card" data-category="packaging">
+            <div class="icon">🥄</div>
+            <h5 class="mt-3">Packaging</h5>
+            <p class="small text-muted">Boxes, cups, spoons and more.</p>
+            <a href="#" class="stretched-link" data-product="Packaging"></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card product-card" data-category="frozen">
+            <div class="icon">❄️</div>
+            <h5 class="mt-3">Frozen Food</h5>
+            <p class="small text-muted">Nuggets, fries, frozen meat & more.</p>
+            <a href="#" class="stretched-link" data-product="Frozen Food"></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card product-card" data-category="cups">
+            <div class="icon">🥤</div>
+            <h5 class="mt-3">Cups & Containers</h5>
+            <p class="small text-muted">Disposable cups, lids & sleeves.</p>
+            <a href="#" class="stretched-link" data-product="Cups & Containers"></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card product-card" data-category="burger">
+            <div class="icon">🍔</div>
+            <h5 class="mt-3">Burger Boxes</h5>
+            <p class="small text-muted">Insulated boxes for hot & fresh deliveries.</p>
+            <a href="#" class="stretched-link" data-product="Burger Boxes"></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Products (sample grid) -->
+      <div class="mt-5" data-aos="fade-up">
+        <h3>Featured Products</h3>
+        <div class="row g-4 mt-3">
+          <!-- Sample product card -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+            <article class="card product-item">
+              <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="card-img-top" alt="Burger box sample">
+              <div class="card-body">
+                <h5 class="card-title">Eco Burger Box</h5>
+                <p class="card-text small text-muted">Strong, grease-resistant burger box made from recycled materials.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Request Quote</a>
+                  <small class="text-muted">MOQ: 100</small>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="card product-item">
+              <img src="https://images.unsplash.com/photo-1546548970-71785318a17b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="card-img-top" alt="wooden spoon sample">
+              <div class="card-body">
+                <h5 class="card-title">Wooden Spoon (Biodegradable)</h5>
+                <p class="card-text small text-muted">Smooth finish, food-grade and compostable.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Request Quote</a>
+                  <small class="text-muted">MOQ: 5000</small>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="card product-item">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="card-img-top" alt="frozen nuggets sample">
+              <div class="card-body">
+                <h5 class="card-title">Chicken Nuggets (Frozen)</h5>
+                <p class="card-text small text-muted">Hygienically packed, ready-to-cook nuggets for quick service kitchens.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <a href="#contact" class="btn btn-sm btn-outline-primary">Request Quote</a>
+                  <small class="text-muted">Cold-chain ready</small>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h3>Get a Quote</h3>
+          <p class="text-muted">Tell us what you need and we'll get back with pricing and delivery details.</p>
+
+          <form id="quoteForm" class="mt-4">
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input class="form-control" required name="name" placeholder="Your name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Business / Shop Name</label>
+              <input class="form-control" name="business" placeholder="Your business name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">What do you need?</label>
+              <textarea class="form-control" rows="4" name="message" placeholder="Tell us about your packaging or frozen food needs"></textarea>
+            </div>
+            <div class="d-flex gap-2 align-items-center flex-wrap">
+              <button class="btn btn-primary" type="submit">Send Request</button>
+              <button class="btn btn-outline-secondary" type="button" id="whatsappBtn">Message on WhatsApp</button>
+              <div id="formMsg" class="text-warning small ms-3" style="display:none">Request sent — we'll contact you soon.</div>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-delay="200">
+          <div class="glass-card p-3">
+            <iframe style="border:0;min-height:300px;width:100%" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=india&amp;t=&amp;z=6&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4">
+    <div class="container d-md-flex justify-content-between align-items-center">
+      <div class="mb-3 mb-md-0">
+        <strong>Veera Agencies</strong>
+        <div class="small text-muted">Quality packaging & frozen foods • Serving across India</div>
+      </div>
+      <div class="text-md-end small">
+        <div><i class="fas fa-phone me-2"></i>Phone: +91-XXXXXXXXXX</div>
+        <div><i class="fas fa-envelope me-2"></i>Email: info@unclepackaging.example</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS Animation Library -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script src="script/script.js"></script>
 </body>
 </html>
