@@ -357,7 +357,7 @@ body {
   color: white;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   transition: all 0.3s ease;
-  animation: buttonEntrance 1s ease-out 0.5s both;
+  
   font-size: 1.2rem;
   font-weight: 600;
 }
@@ -394,7 +394,6 @@ body {
   padding: 14px 28px;
   color: white;
   transition: all 0.3s ease;
-  animation: buttonEntrance 1s ease-out 0.7s both;
   font-size: 1.2rem;
   font-weight: 600;
 }
