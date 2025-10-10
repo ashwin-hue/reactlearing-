@@ -15,6 +15,7 @@
   <!-- AOS Animation Library -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/about.css">
 
 </head>
 <body>
@@ -48,92 +49,99 @@
         <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="allproduct.html">Products</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           <li class="nav-item ms-lg-3">
             <a class="btn btn-cta" href="#contact">Request Quote</a>
-          </li>
+        </li>
         </ul>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-  <header id="home" class="hero-section">
-    <div class="container py-5">
-      <div class="row align-items-center">
-        <div class="col-lg-6">
-          <h1 class="hero-title fade-in-up" data-aos="fade-up">Premium Packaging & Fresh Frozen Foods</h1>
-          <p class="lead text-muted fade-in-up" data-aos="fade-up" data-aos-delay="100">From wooden spoons to burger boxes — high-quality, sustainable packaging and dependable frozen food supplies for restaurants, caterers and retailers.</p>
+   
 
-          <div class="mt-4 fade-in-up" data-aos="fade-up" data-aos-delay="200">
-            <a class="btn btn-primary btn-lg " href="#products">Explore Products</a>
-            <a class="btn btn-outline-secondary btn-lg" href="tel:+91XXXXXXXXXX">Call Us</a>
-          </div>
+  <div class="bg-animation"></div>
+    
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-element" style="width: 100px; height: 100px; top: 10%; left: 5%;"></div>
+        <div class="floating-element" style="width: 150px; height: 150px; top: 60%; left: 80%;"></div>
+        <div class="floating-element" style="width: 80px; height: 80px; top: 80%; left: 10%;"></div>
+        <div class="floating-element" style="width: 120px; height: 120px; top: 30%; left: 90%;"></div>
+    </div>
+    
+    <!-- Navbar -->
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light glass-nav fixed-top py-3">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <div class="logo-circle me-2">UP</div>
+      <div class="brand-text">
+        <div class="brand-title">Veera Agencies</div>
+        <small class="brand-sub">Packaging & Frozen Foods</small>
+      </div>
+    </a>
 
-          <div class="quick-features mt-5 fade-in-up" data-aos="fade-up" data-aos-delay="300">
-            <div class="d-flex gap-3">
-              <div class="feature">
-                <strong>Fast Delivery</strong>
-                <p class="small text-muted mb-0">Local & national shipping</p>
-              </div>
-              <div class="feature">
-                <strong>Custom Orders</strong>
-                <p class="small text-muted mb-0">Bulk & private label</p>
-              </div>
-              <div class="feature">
-                <strong>Food-safe</strong>
-                <p class="small text-muted mb-0">Certified materials</p>
-              </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <button class="close-btn d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Close navigation">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="allproduct.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-cta" href="#contact">Request Quote</a>
+      </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Floating text elements -->
+        <div class="floating-text" style="top: 20%; left: 5%; animation-delay: 0s;">QUALITY</div>
+        <div class="floating-text" style="top: 80%; left: 10%; animation-delay: 1s;">HYGIENE</div>
+        <div class="floating-text" style="top: 30%; right: 8%; animation-delay: 2s;">SUSTAINABILITY</div>
+        <div class="floating-text" style="top: 70%; right: 5%; animation-delay: 3s;">RELIABILITY</div>
+        
+        <!-- Left side - Main heading -->
+        <div class="hero-left">
+            <h1>
+                <span>COMPLETE</span>
+                <span>PACKAGING</span>
+                <span>& FROZEN FOOD</span>
+                <span>SOLUTIONS</span>
+            </h1>
+            <div class="tagline">QUALITY • HYGIENE • SUSTAINABILITY</div>
+        </div>
+        
+        <!-- Center - Product image -->
+        <div class="hero-center">
+            <div class="product-img">
+                <!-- Placeholder for packaging/food image -->
+                <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #e0e0e0, #f5f5f5); border-radius: 15px; display: flex; align-items: center; justify-content: center; color: var(--text-medium); font-weight: 600; text-align: center; padding: 2rem;">
+                    PACKAGING & FROZEN FOOD SOLUTIONS
+                </div>
             </div>
-          </div>
         </div>
-
-        <div class="col-lg-6 text-center hero-visual">
-          <div class="floating-card" data-aos="fade-left" data-aos-delay="300">
-            <img src="https://images.unsplash.com/photo-1556909114-4d0d853e5e25?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Packaging illustration" class="img-fluid main-illus">
-          </div>
+        
+        <!-- Right side - Description and button -->
+        <div class="hero-right">
+            <p>Veera Agencies provides complete packaging solutions and frozen food products for restaurants, caterers and retailers. We focus on quality, hygiene and sustainable materials — ready to serve small orders and large-scale supply chains.</p>
+            <a href="#contact" class="btn-main">GET QUOTE</a>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- ABOUT -->
-  <section id="about" class="py-5">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-7">
-          <div class="card glass-card p-4" data-aos="fade-right">
-            <h2>About Veera Agencies</h2>
-            <p class="text-muted">Veera Agencies provides complete packaging solutions and frozen food products for restaurants, caterers and retailers. We focus on quality, hygiene and sustainable materials — ready to serve small orders and large-scale supply chains.</p>
-            <ul class="list-unstyled mb-0">
-              <li><i class="fas fa-check-circle text-warning me-2"></i>Large inventory of packaging items</li>
-              <li><i class="fas fa-check-circle text-warning me-2"></i>Frozen meat & vegetarian options</li>
-              <li><i class="fas fa-check-circle text-warning me-2"></i>Wholesale & custom packaging</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-5 text-center" data-aos="fade-left" data-aos-delay="200">
-          <div class="about-illus p-4">
-            <svg width="220" height="220" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%">
-                  <stop offset="0%" stop-color="#e8f7ee"/>
-                  <stop offset="100%" stop-color="#f7efe8"/>
-                </linearGradient>
-              </defs>
-              <rect rx="24" width="200" height="200" fill="url(#g1)"/>
-              <g transform="translate(30,40)" fill="#9fbf9f">
-                <rect x="0" y="18" width="110" height="18" rx="6"/>
-                <rect x="10" y="0" width="90" height="18" rx="6"/>
-                <rect x="18" y="36" width="70" height="12" rx="6"/>
-              </g>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
   <!-- PRODUCTS -->
   <section id="products" class="py-5 bg-soft">
@@ -141,45 +149,6 @@
       <div class="text-center mb-5" data-aos="fade-up">
         <h2>Product Categories</h2>
         <p class="text-muted">Browse our catalog — click any category to see products and request a quote.</p>
-      </div>
-
-      <div class="row g-4">
-        <!-- Category Card -->
-        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
-          <div class="card product-card" data-category="packaging">
-            <div class="icon">🥄</div>
-            <h5 class="mt-3">Packaging</h5>
-            <p class="small text-muted">Boxes, cups, spoons and more.</p>
-            <a href="#" class="stretched-link" data-product="Packaging"></a>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-          <div class="card product-card" data-category="frozen">
-            <div class="icon">❄️</div>
-            <h5 class="mt-3">Frozen Food</h5>
-            <p class="small text-muted">Nuggets, fries, frozen meat & more.</p>
-            <a href="#" class="stretched-link" data-product="Frozen Food"></a>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-          <div class="card product-card" data-category="cups">
-            <div class="icon">🥤</div>
-            <h5 class="mt-3">Cups & Containers</h5>
-            <p class="small text-muted">Disposable cups, lids & sleeves.</p>
-            <a href="#" class="stretched-link" data-product="Cups & Containers"></a>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
-          <div class="card product-card" data-category="burger">
-            <div class="icon">🍔</div>
-            <h5 class="mt-3">Burger Boxes</h5>
-            <p class="small text-muted">Insulated boxes for hot & fresh deliveries.</p>
-            <a href="#" class="stretched-link" data-product="Burger Boxes"></a>
-          </div>
-        </div>
       </div>
 
       <!-- Featured Products (sample grid) -->
@@ -256,7 +225,7 @@
             </div>
             <div class="d-flex gap-2 align-items-center flex-wrap">
               <button class="btn btn-primary" type="submit">Send Request</button>
-              <button class="btn btn-outline-secondary" type="button" id="whatsappBtn">Message on WhatsApp</button>
+               
               <div id="formMsg" class="text-warning small ms-3" style="display:none">Request sent — we'll contact you soon.</div>
             </div>
           </form>
@@ -264,7 +233,7 @@
 
         <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-delay="200">
           <div class="glass-card p-3">
-            <iframe style="border:0;min-height:300px;width:100%" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=india&amp;t=&amp;z=6&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+            <iframe style="border:0;min-height:300px;width:100%" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.3520157171592!2d80.2024236!3d13.1401817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265006d4dad7f%3A0xb9a09ef026a557ad!2sVeera%20Agencies!5e0!3m2!1sen!2sin!4v1759752920239!5m2!1sen!2sin ></iframe>"></iframe>
           </div>
         </div>
       </div>
@@ -276,10 +245,10 @@
     <div class="container d-md-flex justify-content-between align-items-center">
       <div class="mb-3 mb-md-0">
         <strong>Veera Agencies</strong>
-        <div class="small text-muted">Quality packaging & frozen foods • Serving across India</div>
+         
       </div>
       <div class="text-md-end small">
-        <div><i class="fas fa-phone me-2"></i>Phone: +91-XXXXXXXXXX</div>
+        <div><i class="fas fa-phone me-2"></i>Phone: +91 9840317043</div>
         <div><i class="fas fa-envelope me-2"></i>Email: info@unclepackaging.example</div>
       </div>
     </div>
