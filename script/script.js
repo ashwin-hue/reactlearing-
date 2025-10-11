@@ -17,32 +17,53 @@ window.addEventListener('scroll', function() {
 });
 
 // Product card click - redirect to individual product pages
-document.querySelectorAll('.product-card .stretched-link').forEach(a => {
-  a.addEventListener('click', (e) => {
-    e.preventDefault();
-    const product = e.currentTarget.dataset.product || '';
+// This handles the stretched-link clicks
+document.addEventListener('DOMContentLoaded', function() {
+  const productLinks = document.querySelectorAll('.product-card .stretched-link');
+  
+  productLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      // Get the href from the link
+      const targetPage = this.getAttribute('href');
+      
+      if (targetPage && targetPage !== '#') {
+        // Navigate to the product page
+        window.location.href = targetPage;
+      }
+    });
+  });
+  
+  // Also make the entire card clickable
+  const productCards = document.querySelectorAll('.product-card');
+  
+  productCards.forEach(card => {
+    card.style.cursor = 'pointer';
     
-    // Determine which page to redirect to based on the product
-    let targetPage = 'product.html'; // default page
+    card.addEventListener('click', function(e) {
+      // Find the stretched link inside this card
+      const link = this.querySelector('.stretched-link');
+      
+      if (link && !e.target.closest('a')) {
+        e.preventDefault();
+        const targetPage = link.getAttribute('href');
+        
+        if (targetPage && targetPage !== '#') {
+          window.location.href = targetPage;
+        }
+      }
+    });
     
-    // Map products to specific pages
-    const productPages = {
-      'Packaging': 'product.html',
-      'Sauce': 'sauce-products.html',
-      'Masala': 'masala-products.html',
-      'Cake Boxes': 'cake-boxes.html',
-      'Essence': 'essence-products.html',
-      'Crush & Syrup': 'crush-syrup.html',
-      'Powder Mix': 'powder-mix.html',
-      'Frozen Foods': 'frozen-foods.html'
-    };
+    // Add hover effect
+    card.addEventListener('mouseenter', function() {
+      this.style.transform = 'translateY(-5px) scale(1.02)';
+    });
     
-    if (productPages[product]) {
-      targetPage = productPages[product];
-    }
-    
-    // Redirect to the product page with product info as URL parameter
-    window.location.href = `${targetPage}?product=${encodeURIComponent(product)}`;
+    card.addEventListener('mouseleave', function() {
+      this.style.transform = '';
+    });
   });
 });
 
@@ -50,16 +71,7 @@ document.querySelectorAll('.product-card .stretched-link').forEach(a => {
 const waBtn = document.getElementById('whatsappBtn');
 if(waBtn) waBtn.addEventListener('click', ()=>{
   const text = encodeURIComponent('Hello Veera Agencies, I would like a quote.');
-  window.open(`https://wa.me/9840317043?text=${text}`, '_blank');
-});
-
-// Mock form submit (replace with AJAX endpoint if available)
-document.getElementById('quoteForm')?.addEventListener('submit', function(e){
-  e.preventDefault();
-  // show message
-  const msg = document.getElementById('formMsg');
-  msg.style.display = 'inline-block';
-  setTimeout(()=>{ msg.style.display = 'none'; this.reset(); }, 2500);
+  window.open(`https://wa.me/919840317043?text=${text}`, '_blank');
 });
 
 // Smooth scroll for navbar links
@@ -68,7 +80,17 @@ document.querySelectorAll('.nav-link').forEach(a=>{
     const href = this.getAttribute('href');
     if(href && href.startsWith('#')){
       e.preventDefault();
-      document.querySelector(href)?.scrollIntoView({behavior:'smooth', block:'start'});
+      const target = document.querySelector(href);
+      if(target) {
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+        
+        // Close mobile menu after clicking
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+          const navbarToggler = document.querySelector('.navbar-toggler');
+          if(navbarToggler) navbarToggler.click();
+        }
+      }
     }
   });
 });
@@ -85,17 +107,6 @@ document.querySelectorAll('.nav-link').forEach(a=>{
   }
   requestAnimationFrame(tick);
 })();
-
-// Close mobile menu when clicking a link
-document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', function() {
-    const navbarCollapse = document.querySelector('.navbar-collapse');
-    if (navbarCollapse && navbarCollapse.classList.contains('show')) {
-      const navbarToggler = document.querySelector('.navbar-toggler');
-      navbarToggler.click();
-    }
-  });
-});
 
 // Mobile menu improvements
 document.addEventListener('DOMContentLoaded', function() {
@@ -121,28 +132,9 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 
-// Enhanced product card interactions
-document.addEventListener('DOMContentLoaded', function() {
-  const productCards = document.querySelectorAll('.product-card');
-  
-  productCards.forEach(card => {
-    card.addEventListener('click', function(e) {
-      // Add click effects
-      this.style.transform = 'scale(0.98)';
-      setTimeout(() => {
-        this.style.transform = '';
-      }, 150);
-    });
-    
-    card.addEventListener('mouseenter', function() {
-      this.style.cursor = 'pointer';
-    });
-  });
-});
-
 // WhatsApp functionality
 function sendWhatsAppMessage(message = '') {
-    const phoneNumber = '919840317043'; // Replace with actual number (without +)
+    const phoneNumber = '919840317043';
     
     // If no custom message provided, use a default one
     const defaultMessage = 'Hello! I would like to get a quote for your products.';
@@ -179,7 +171,7 @@ function sendFormAsWhatsApp() {
     sendWhatsAppMessage(whatsappMessage);
 }
 
-// Initialize WhatsApp buttons
+// Initialize WhatsApp buttons and form
 document.addEventListener('DOMContentLoaded', function() {
     // WhatsApp button in contact form
     const whatsappBtn = document.getElementById('whatsappBtn');
@@ -195,10 +187,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 if (this.getAttribute('href') === '#contact') {
                     e.preventDefault();
                     // Scroll to contact form first
-                    document.getElementById('contact')?.scrollIntoView({ 
-                        behavior: 'smooth' 
-                    });
-                } else {
+                    const contactSection = document.getElementById('contact');
+                    if(contactSection) {
+                        contactSection.scrollIntoView({ 
+                            behavior: 'smooth' 
+                        });
+                    }
+                } else if (this.classList.contains('btn-main')) {
                     e.preventDefault();
                     sendWhatsAppMessage();
                 }

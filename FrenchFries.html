@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>French Fries — Veera Agencies</title>
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="bg-shift"></div>
+        <div class="floating-word">CRUNCHY</div>
+        <div class="floating-word">GOLDEN</div>
+        <div class="floating-word">POTATO</div>
+        <div class="floating-word">WHOLESALE</div>
+        <div class="floating-word">FRESH</div>
+      
+        <div class="hero-grid">
+          <div class="content reveal-up">
+            <div class="kicker">SNACK PARTNER</div>
+            <h1 class="product-title">French Fries</h1>
+            <p class="lead product-desc">
+              Golden, crispy French fries made from premium potatoes — perfectly seasoned and ideal for every quick-serve kitchen.
+            </p>
+            <ul class="features">
+              <li><i class="fa-solid fa-check"></i> Made from farm-fresh potatoes</li>
+              <li><i class="fa-solid fa-check"></i> Crispy outside, fluffy inside</li>
+              <li><i class="fa-solid fa-check"></i> Great for cafés and fast food outlets</li>
+            </ul>
+            <div class="ctas">
+              <button class="btn-primary" onclick="location.href='tel:+91 98403 17043'">Call to Order</button>
+              <a class="btn-ghost" href="allproduct.html">Explore More</a>
+            </div>
+            <div class="product-badge">
+              <img src="images/french-fries.jpeg" alt="French Fries">
+              French Fries
+            </div>
+          </div>
+      
+          <div class="visual-wrap">
+            <div class="visual-card float" id="visualCard">
+              <div class="product-img" id="productPlane">
+                <img src="images/french-fries.jpeg" alt="French Fries">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      
+      
+
+<script>
+/* Parallax tilt effect on mouse move and subtle auto-tilt on mobile */
+(function(){
+  const card = document.getElementById('visualCard');
+  const plane = document.getElementById('productPlane');
+
+  // mouse tilt (desktop)
+  function handleMove(e){
+    const rect = card.getBoundingClientRect();
+    const cx = rect.left + rect.width/2;
+    const cy = rect.top + rect.height/2;
+    const dx = (e.clientX - cx);
+    const dy = (e.clientY - cy);
+    const rx = (-dy / rect.height) * 8; // rotateX
+    const ry = (dx / rect.width) * 10;  // rotateY
+    card.style.transform = `translateY(-8px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(-2deg)`;
+    plane.querySelector('img').style.transform = `translateZ(38px) rotateZ(-6deg) translateX(${ry/2}px)`;
+  }
+  function reset(){
+    card.style.transform = '';
+    plane.querySelector('img').style.transform = '';
+  }
+
+  if(window.matchMedia('(hover: hover)').matches){
+    window.addEventListener('mousemove', handleMove);
+    card.addEventListener('mouseleave', reset);
+  } else {
+    // small oscillating tilt for touch devices
+    let t=0;
+    setInterval(()=> {
+      t+=0.02;
+      const rx = Math.sin(t)*3;
+      const ry = Math.cos(t)*2;
+      card.style.transform = `translateY(-6px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(-1deg)`;
+    },30);
+  }
+
+  // optional: subtle floating stop on user interaction
+  card.addEventListener('mouseenter', ()=> card.classList.remove('float'));
+  card.addEventListener('mouseleave', ()=> card.classList.add('float'));
+
+  // Accessibility: reduce motion respect
+  const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(mq.matches){
+    card.style.animation = 'none';
+    document.querySelectorAll('.floating-word').forEach(n=>n.style.animation='none');
+    document.querySelector('.bg-shift').style.animation='none';
+    document.querySelector('.watermark').style.animation='none';
+  }
+})();
+</script>
+
+</body>
+</html>
