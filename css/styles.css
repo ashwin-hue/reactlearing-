@@ -376,7 +376,7 @@ body {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
   background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
   color: white;
-  animation: buttonHover 0.5s ease-out forwards;
+  
 }
 
 @keyframes buttonHover {
@@ -401,7 +401,7 @@ body {
   border-color: white;
   color: white;
   transform: translateY(-2px) scale(1.05);
-  animation: buttonHover 0.5s ease-out forwards;
+   
 }
 
 /* Enhanced Cards - Green Theme */
@@ -461,7 +461,7 @@ body {
 /* Fix for product cards and links */
 .product-card {
   position: relative;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+   
   height: 100%;
   cursor: pointer;
   border-radius: 20px;
@@ -472,7 +472,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.2);
   overflow: hidden;
   color: var(--text-dark);
-  animation: cardEntrance 0.8s ease-out both;
+   
 }
 
 @keyframes cardEntrance {
@@ -525,8 +525,7 @@ body {
   justify-content: center;
   margin: 0 auto;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
-  animation: iconFloat 3s infinite ease-in-out;
+   
 }
 
 @keyframes iconFloat {
@@ -536,7 +535,7 @@ body {
 
 .product-card:hover .icon {
   transform: scale(1.2) rotate(10deg);
-  animation: iconHover 0.5s ease-out forwards;
+   
 }
 
 @keyframes iconHover {
@@ -566,7 +565,7 @@ body {
 .product-item {
   border-radius: 20px;
   overflow: hidden;
-  transition: all 0.4s ease;
+   
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.2);
